@@ -38,7 +38,8 @@
 ## 📑 فهرس المحتويات | Table of Contents
 
 - [🌟 نظرة عامة على المشروع | Project Overview](#-نظرة-عامة-على-المشروع--project-overview)
-- [📱 وحدات ومميزات التطبيق | App Modules & Features](#-وحدات-ومميزات-التطبيق--app-modules--features)
+- [📱 معرض شاشات التطبيق (12 شاشة) | Screens Showcase](#-معرض-شاشات-التطبيق-12-شاشة--screens-showcase)
+- [📋 وحدات ومميزات التطبيق | App Modules & Features](#-وحدات-ومميزات-التطبيق--app-modules--features)
 - [✨ أبرز المزايا التقنية والهندسية | Key Engineering Highlights](#-أبرز-المزايا-التقنية-والهندسية--key-engineering-highlights)
 - [🏗️ الهيكلية المعمارية | Architectural Design](#️-الهيكلية-المعمارية--architectural-design)
 - [📂 هيكل مجلدات المشروع | Directory Structure](#-هيكل-مجلدات-المشروع--directory-structure)
@@ -57,7 +58,36 @@
 
 ---
 
-## 📱 وحدات ومميزات التطبيق | App Modules & Features
+## 📱 معرض شاشات التطبيق (12 شاشة) | Screens Showcase
+
+### 1. البداية والتمهيد (Splash & Onboarding)
+
+| شاشة البداية (Splash) | التمهيد 1 (Onboarding 1) | التمهيد 2 (Onboarding 2) | التمهيد 3 (Onboarding 3) |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/screenshots/splash.png" width="210" alt="Splash"/> | <img src="assets/screenshots/onboarding_1.png" width="210" alt="Onboarding 1"/> | <img src="assets/screenshots/onboarding_2.png" width="210" alt="Onboarding 2"/> | <img src="assets/screenshots/onboarding_3.png" width="210" alt="Onboarding 3"/> |
+| شاشة الإقلاع بشعار المتجر | التعريف بمنتجات التجميل | سهولة التصفح والعروض | بدء تجربة التسوق |
+
+---
+
+### 2. دورة المصادقة (Authentication Flow)
+
+| تسجيل الدخول (Login) | إنشاء حساب (Create Account) | التحقق من الرمز (Verify OTP) | استعادة كلمة المرور (Forget Password) |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/screenshots/login.png" width="210" alt="Login"/> | <img src="assets/screenshots/create_account.png" width="210" alt="Create Account"/> | <img src="assets/screenshots/verify_code.png" width="210" alt="Verify OTP"/> | <img src="assets/screenshots/forget_password.png" width="210" alt="Forget Password"/> |
+| تسجيل الدخول برقم الجوال | إنشاء حساب مستخدم جديد | إدخال كود التحقق مع العداد | استعادة الوصول للحساب |
+
+---
+
+### 3. تجربة التسوق والحساب (Store, Cart & Profile)
+
+| الرئيسية (Home) | التصنيفات (Categories) | سلة المشتريات (Cart) | الملف الشخصي (Profile) |
+|:---:|:---:|:---:|:---:|
+| <img src="assets/screenshots/home.png" width="210" alt="Home"/> | <img src="assets/screenshots/categories.png" width="210" alt="Categories"/> | <img src="assets/screenshots/cart.png" width="210" alt="Cart"/> | <img src="assets/screenshots/profile.png" width="210" alt="Profile"/> |
+| العروض ومنتجات التجميل | تصفح أقسام المتجر | إدارة السلة وإتمام الطلب | إدارة بيانات المستخدم |
+
+---
+
+## 📋 وحدات ومميزات التطبيق | App Modules & Features
 
 | الوحدة | الوصف والمزايا الرئيسية |
 |:---|:---|
